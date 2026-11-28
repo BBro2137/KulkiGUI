@@ -32,7 +32,7 @@ if you cannot use the script then please make a bug report on this github reposi
 >
 > [Nexomia](https://nexomia.win) (confirmed to be working on: version v5.1.5)
 >
-> [Madium](https://getmadium.net) (confirmed to be working on: version v5.2.2)
+> [Madium](https://getmadium.net) (confirmed to be working on: version v5.3.0)
 >
 > [Velocity](https://getvelocity.llc) (confirmed to be working on: version v5.2.2)
 >
