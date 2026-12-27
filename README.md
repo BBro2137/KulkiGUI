@@ -36,7 +36,7 @@ if you cannot use the script then please make a bug report on this github reposi
 >
 > [Velocity](https://getvelocity.llc) (confirmed to be working on: version v5.2.2)
 >
-> [Delta (Android)](https://deltaexploits.gg) (confirmed to be working on: version v5.2.2)
+> [Delta (Android)](https://deltaexploits.gg) (confirmed to be working on: version v5.3.0)
 
 # FAQ
 <details>
